@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Omnipotent developer perspectives",
+    "description": "Adds architect, backend, frontend, UI, and product perspectives to session prompts in four focused profiles. Use `/omnipotent coding`, `/omnipotent review`, `/omnipotent design`, or `/omnipotent full` to switch this session; `/omnipotent default` restores the configured default and `/omnipotent` shows the active roles. Session choices come from the session log and survive resume and fork. The plugin adds prompt guidance only; it does not change tools, permissions, or models."
+  }
+}

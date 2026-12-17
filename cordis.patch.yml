@@ -1,0 +1,7 @@
+- insert:
+    - id: omnipotent-dev
+      name: dsh-plugin-omnipotent-dev
+      config:
+        mode: full
+        projectContext: ''
+        allowSessionSwitch: true

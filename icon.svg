@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="omnipotent-facet" x1="8" y1="7" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5CC8EE"/>
+      <stop offset="1" stop-color="#4F68DE"/>
+    </linearGradient>
+    <linearGradient id="omnipotent-spoke" x1="18" y1="6" x2="18" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4A84E4"/>
+      <stop offset="1" stop-color="#7D6BE5"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 6.5 29.2 14.65 24.9 27.8 11.1 27.8 6.8 14.65Z" fill="url(#omnipotent-facet)" fill-opacity="0.16" stroke="url(#omnipotent-facet)" stroke-width="1.9" stroke-linejoin="round"/>
+  <path d="M18 18.28 18 6.5M18 18.28 29.2 14.65M18 18.28 24.9 27.8M18 18.28 11.1 27.8M18 18.28 6.8 14.65" stroke="url(#omnipotent-spoke)" stroke-width="1.15" stroke-linecap="round" opacity="0.82"/>
+  <circle cx="18" cy="18.28" r="2.35" fill="#F0AE47"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "全能研发角色",
+    "description": "为会话系统指令注入架构师、后端开发、前端开发、UI 设计师与产品经理五种可执行研发视角，并提供 full、coding、design、review 四个档位。输入 `/omnipotent coding`、`/omnipotent review` 等命令可切换当前会话；`/omnipotent default` 恢复配置默认值，`/omnipotent` 查看当前激活角色。会话选择来自会话日志，恢复与派生后仍然有效。插件只增加提示词指导，不改变工具、权限或模型。"
+  }
+}
