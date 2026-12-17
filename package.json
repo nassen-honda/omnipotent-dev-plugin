@@ -3,7 +3,14 @@
   "version": "0.1.0",
   "description": "Five working developer perspectives for DeepSeek Harness sessions, with switchable role profiles.",
   "license": "MIT",
-  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nassen-honda/omnipotent-dev-plugin.git"
+  },
+  "homepage": "https://github.com/nassen-honda/omnipotent-dev-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/nassen-honda/omnipotent-dev-plugin/issues"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
